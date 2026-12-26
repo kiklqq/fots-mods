@@ -2,12 +2,6 @@
 
 Index of native Rust mods for **Flight of the Swallow** (Unity IL2CPP x64).
 
-> **Status:** Experimental prototype / proof of concept — not a production-grade project. Expect rough edges, bugs, and breaking changes.
->
-> **Compatibility:** Tested on **Flight of the Swallow v0.23**; no guarantee of compatibility with other game versions.
->
-> *Unofficial project — not affiliated with, endorsed by, or associated with the original creator of Flight of the Swallow.*
-
 ## Modloader (Required)
 
 - **[`fots-modloader`](https://github.com/kiklqq/fots-modloader)** ([Download latest](https://github.com/kiklqq/fots-modloader/releases/latest)) — Suspended injector (`FotS_Modded.exe`), native IL2CPP modloader (`modloader.dll`), DX11 `egui` overlay host, Rust SDK (`fots-modloader-abi` / `fots-modloader-sdk`), and the [`fots-modding`](https://github.com/kiklqq/fots-modloader/tree/develop/.agents/skills/fots-modding) reverse-engineering & modding skill.
