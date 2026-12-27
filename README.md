@@ -2,9 +2,9 @@
 
 A collection of unofficial community mods for **Flight of the Swallow**.
 
-> **Note:** All mods here are experimental prototypes / proofs of concept, tested on **Flight of the Swallow v0.23** (Windows). Expect rough edges, bugs, and breaking changes.
+> **Status:** Experimental prototype / proof of concept — not a finished product. Expect rough edges, bugs, and breaking changes. Tested on **Flight of the Swallow v0.23** (Windows).
 
-## Getting Started
+## Install
 
 1. Download and install **[`fots-modloader`](https://github.com/kiklqq/fots-modloader)** ([Latest Release](https://github.com/kiklqq/fots-modloader/releases/latest)) into your **Flight of the Swallow** folder.
 2. Download any mod `.dll` files you want from the links below and drop them into the `Mods/` folder.
@@ -21,6 +21,6 @@ A collection of unofficial community mods for **Flight of the Swallow**.
 - **[`fots-portable`](https://github.com/kiklqq/fots-portable)** ([Download latest](https://github.com/kiklqq/fots-portable/releases/latest)) — Keeps saves, settings, and logs inside your game folder (`Mods/data/portable/`) instead of your Windows profile or registry. Great for portable installs or running multiple copies side by side.
 - **[`fots-profiler`](https://github.com/kiklqq/fots-profiler)** ([Download latest](https://github.com/kiklqq/fots-profiler/releases/latest)) — Performance booster & FPS monitor (`F9 -> Profiler`). **Unlocks native NVIDIA DLSS** (`Quality` / `Balanced` / `Performance`) on RTX GPUs, includes 1-click performance presets, fixes the 30 FPS cap bug after returning to the Main Menu, and tracks FPS/frame times.
 
-## License
+---
 
-[MIT](LICENSE)
+*Unofficial project — not affiliated with, endorsed by, or associated with the original creator of Flight of the Swallow.*
